@@ -15,6 +15,11 @@
             margin: 0;
         }
 
+        body{
+            background: black;
+            color: white;
+        }
+
         #header{
             display: flex;
             flex-direction: column;
